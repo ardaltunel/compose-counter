@@ -27,3 +27,9 @@
 - Uygulama basit görünse de birden fazla ekran kullanımı kullanıcıdan veri alma kullanıcıya anlık geri bildirim verme ve tasarım düzeni gibi birçok konuyu pratik olarak deneyimleme fırsatı sundu.
 - Geliştirme sürecinde karşılaştığım hatalar ilk başta zorlayıcı olsa da çözüm ararken hem araştırma becerilerim gelişti hem de kodun nasıl çalıştığını daha iyi anladım.
 - Sonuç olarak bu proje mobil uygulama gelişimini daha iyi anlamamı sağladı ve öğrendiklerimi gerçek bir uygulamada kullanmama imkan tanıdı.
+
+# Uygulama içi görseller;
+<img width="1919" height="1021" alt="image" src="https://github.com/user-attachments/assets/f6e9ff01-0c45-4ded-9f7b-e412ea51e599" />
+<img width="1919" height="1020" alt="image" src="https://github.com/user-attachments/assets/2f49b09f-f860-4531-ad3f-08cc1477aad7" />
+
+
